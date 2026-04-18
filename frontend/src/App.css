@@ -1,0 +1,129 @@
+.App {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.App-header {
+  margin-bottom: 40px;
+}
+
+.chat-container {
+  margin: 20px 0;
+}
+
+.chat-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.url-input {
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.analyze-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.analyze-btn:hover {
+  background-color: #0056b3;
+}
+
+.error-message {
+  color: #dc3545;
+  background-color: #f8d7da;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+.loading {
+  color: #007bff;
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.verdict-container {
+  margin-top: 30px;
+  text-align: left;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.verdict-header {
+  text-align: center;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.verdict-green {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.verdict-yellow {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.verdict-red {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.explanation-bullets {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.explanation-bullets li {
+  margin-bottom: 8px;
+}
+
+.domain-info {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.domain-info h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .App {
+    padding: 10px;
+  }
+
+  .url-input, .analyze-btn {
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+
+  .chat-form {
+    flex-direction: column;
+  }
+
+  .verdict-container {
+    padding: 15px;
+  }
+}
